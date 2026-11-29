@@ -8,6 +8,14 @@
     <atom:link href="https://mysteriendramen.ch/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- Wird von tools/sitemap_feed.py erzeugt; nicht von Hand bearbeiten -->
     <item>
+      <title>Aus der dramaturgischen Werkstatt der Mysteriendramen</title>
+      <link>https://mysteriendramen.ch/blog/2026-11-29-dramaturgische-werkstatt.html</link>
+      <guid isPermaLink="true">https://mysteriendramen.ch/blog/2026-11-29-dramaturgische-werkstatt.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Dramaturgie</category>
+      <description>Wie meine dramaturgische Begleitung der Mysteriendramen aussah: Gespräche mit der Regie, Fragen an die Figuren und eine Szene, die oft Aufregung auslöste.</description>
+    </item>
+    <item>
       <title>Von Goethes Märchen zur Pforte der Einweihung</title>
       <link>https://mysteriendramen.ch/blog/2026-11-15-goethes-maerchen.html</link>
       <guid isPermaLink="true">https://mysteriendramen.ch/blog/2026-11-15-goethes-maerchen.html</guid>
