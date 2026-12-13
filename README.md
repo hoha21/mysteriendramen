@@ -40,6 +40,7 @@ Jeder Beitrag erhält genau eine Rubrik (`<span class="tag">`, im JSON-LD als
 - **Figuren** – Porträts einzelner Gestalten
 - **Dramaturgie** – Bühne, Sprache, Inszenierung, eigene dramaturgische Arbeit
 - **Kontexte** – die Dramen in Literatur-, Theater- und Geistesgeschichte
+- **Einweihung** – Schulungs- und Einweihungswege in den Dramen, Schwelle, Meditation und Initiation (seit 13.12.2026)
 
 ## Redaktionsplan
 Themen und Termine: [REDAKTIONSPLAN.md](REDAKTIONSPLAN.md). Beiträge erscheinen

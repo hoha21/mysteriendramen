@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mysteriendramen.ch/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://mysteriendramen.ch/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://mysteriendramen.ch/literatur.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://mysteriendramen.ch/gestalten.html</loc>
@@ -43,6 +43,10 @@
   <url>
     <loc>https://mysteriendramen.ch/en/legal-notice.html</loc>
     <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://mysteriendramen.ch/blog/2026-12-13-knoten-im-weltenwerden.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://mysteriendramen.ch/blog/2026-11-29-dramaturgische-werkstatt.html</loc>

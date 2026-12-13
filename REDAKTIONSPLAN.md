@@ -5,9 +5,10 @@ Reihenfolge, Titel und Termine können hier jederzeit geändert werden.
 Status: «offen» → «Entwurf liegt vor» (im lokalen Ordner) → «veröffentlicht»; «gestrichen» wird übersprungen.
 
 Rhythmus: in der Regel ein Beitrag alle zwei Wochen, **sonntags**, im Wechsel mit karmaforschung.ch; zusätzliche Beiträge sind jederzeit möglich
+**Dezember 2026 auf Wunsch von Alexander wöchentlich: 13.12., 20.12., 27.12.; ab Januar 2027 wieder alle zwei Wochen.**
 (karmaforschung.ch: 25.10., 8.11., 22.11. …; mysteriendramen.ch: 1.11., 15.11., 29.11. …).
 
-Rubriken (fester Satz, siehe README.md): Allgemeines, Aspekte, Figuren, Dramaturgie, Kontexte.
+Rubriken (fester Satz, siehe README.md): Allgemeines, Aspekte, Figuren, Dramaturgie, Kontexte, Einweihung.
 
 Literaturangaben sind Ausgangspunkte und werden beim Schreiben an der Quelle geprüft
 (nur Verifiziertes; Deutungen und Arbeitshypothesen werden als solche gekennzeichnet).
@@ -25,8 +26,10 @@ Beiträge mit eigenen Erfahrungen Alexanders entstehen nur aus seinem Input; nic
 | 31.10.2026 | Kontexte | Ein Mysteriendrama für heute? Wo Reinkarnation und Karma im Leben auftauchen (Anlass: Andreas Laudert, Lesung 30.10. im Unternehmen Mitte) | Programmseite und Newsletter Unternehmen Mitte; Lessing, Erziehung des Menschengeschlechts §§ 98–99; Alexanders Eindrücke der Lesung | veröffentlicht (zusätzlicher Beitrag) |
 | 15.11.2026 | Kontexte | Goethes Märchen und die Mysteriendramen – von der „Grünen Schlange und der schönen Lilie“ zur *Pforte der Einweihung* | Goethe, *Das Märchen*, in: *Unterhaltungen deutscher Ausgewanderten* (1795); Steiner, *Goethes Geistesart in ihrer Offenbarung durch seinen Faust und durch das Märchen von der Schlange und der Lilie* (1918, GA 22); GA 14; Entstehungsgeschichte der *Pforte* an der Quelle prüfen | veröffentlicht |
 | 29.11.2026 | Dramaturgie | Aus der dramaturgischen Werkstatt – wie die Suchbewegung in der konkreten Arbeit aussah: Gespräche mit den Regieführenden, einzelne Szenen. **Angekündigt** in „Kein Lesedrama“ und „Johannes Thomasius“ | **Input von Alexander nötig** (Szenen, Gespräche, Inszenierungen); GA 282 | veröffentlicht |
-| 13.12.2026 | Figuren | Maria und die Frauengestalten der Dramen (Theodora, Maria, Felicia Balde u. a.). **Angekündigt** am Ende des Messianismus-Beitrags | GA 14 (Personenverzeichnisse, einschlägige Bilder) | offen |
-| 27.12.2026 | Aspekte | Die Widersacher auf der Bühne – Luzifer und Ahriman | GA 14, bes. *Der Hüter der Schwelle* und *Der Seelen Erwachen* | offen |
+| 13.12.2026 | Einweihung | Ein Knoten im Weltenwerden – Close Reading des dritten Bildes der *Pforte* mit dem siebten Bild und der ägyptischen Tempelszene (*Der Seelen Erwachen*, Bild 7–8). **Abweichung vom Plan auf Wunsch von Alexander (13.12.2026)** | GA 14 (Ausgabe 2024); GA 44, Nachträgliche Bemerkungen; GA 147; GA 233; Alexanders Deutungsansatz | Entwurf liegt vor |
+| 20.12.2026 | Einweihung | Maria und die ägyptische Einweihung – die Tempelszene in *Der Seelen Erwachen* (Bild 7–9), ägyptische Einweihung in der Ägyptologie, Ägypten und die Aufklärung. **Zusätzlicher Beitrag, direkt anschliessend an „Ein Knoten im Weltenwerden“ (13.12.); ausgegliedert auf Wunsch von Alexander (13.12.2026)** | GA 14 (Ausgabe 2024); GA 106; GA 147; GA 265; GA 277a; Assmann (1998, 2000, 2002, 2004, 2010); Hornung, *Einführung in die Ägyptologie*; Schlögl; Luiselli; Dunand/Zivie-Coche | Entwurf liegt vor (in `entwuerfe/`, am 20.12. nach `blog/` verschieben) |
+| 27.12.2026 | Figuren | Maria und die Frauengestalten der Dramen (Theodora, Maria, Felicia Balde u. a.). **Angekündigt** am Ende des Messianismus-Beitrags und des Werkstatt-Beitrags; Anschluss an „Ein Knoten im Weltenwerden“ und „Maria und die ägyptische Einweihung“ (verschoben vom 13.12.2026) | GA 14 (Personenverzeichnisse, einschlägige Bilder) | offen |
+| offen (verschoben vom 27.12.2026) | Aspekte | Die Widersacher auf der Bühne – Luzifer und Ahriman | GA 14, bes. *Der Hüter der Schwelle* und *Der Seelen Erwachen*; Sphinxgestalten im ägyptischen Tempel (angekündigt in „Maria und die ägyptische Einweihung“) | offen |
 | 10.01.2027 | Kontexte | Strindberg und das Stationendrama – *Nach Damaskus* als Gegenstück | Strindberg, *Nach Damaskus* (Teile I–III); Bezug zur Untersuchung „Architektur der Einweihung“ | offen |
 | 24.01.2027 | Kontexte | Goethes Faust und die Mysteriendramen – Erkenntnisweg, Widersacher und Erlösung im Vergleich | Goethe, *Faust I* (1808) und *Faust II* (1832); Steiner, GA 22 sowie Faust-Vorträge (GA 272, 273); Höhne, *Faust als Vorbild?* (2005); GA 14 | offen |
 | 07.02.2027 | Figuren | Capesius und Strader – Wissenschaft, Zweifel und Geist | GA 14 | offen |
